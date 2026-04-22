@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>About |  FarmSense AI</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Outfit', sans-serif;
+    background: #eef7f1;
+    color: #1f3d2b;
+  }
+
+  header {
+    background: #0f5132;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  header h1 {
+    color: #fff;
+    font-family: 'Playfair Display', serif;
+  }
+
+  nav a {
+    color: #d1e7dd;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  nav a:hover {
+    color: #ffffff;
+  }
+
+  .hero {
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url('https://images.unsplash.com/photo-1500382017468-9049fed747ef') center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+  }
+
+  .hero h2 {
+    font-size: 3rem;
+    font-family: 'Playfair Display', serif;
+  }
+
+  .hero p {
+    margin-top: 15px;
+    font-size: 1.2rem;
+    max-width: 600px;
+  }
+
+  .container {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 20px;
+  }
+
+  .card {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: 0.3s;
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+  }
+
+  .card h3 {
+    margin-bottom: 10px;
+    color: #0f5132;
+  }
+
+  .split {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .split img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 12px;
+  }
+
+  .features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+  }
+
+  .feature-box {
+    background: #d1e7dd;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+  }
+
+  footer {
+    background: #0f5132;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+  }
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🌾 FarmSense AI</h1>
+  <nav>
+    <a href="{{ url_for('home') }}">Home</a>
+    <a href="{{ url_for('project') }}">Predict</a>
+    <a href="{{ url_for('about') }}">About</a>
+    <a href="{{ url_for('contact') }}">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h2>Smarter Farming Starts Here</h2>
+    <p>Transform your agricultural decisions using intelligent crop prediction powered by data and machine learning.</p>
+  </div>
+</section>
+
+<div class="container">
+
+  <div class="card split">
+    <img src="https://images.unsplash.com/photo-1560493676-04071c5f467b" alt="farming">
+    <div>
+      <h3>🌱 Our Vision</h3>
+      <p>
+        GreenHarvest AI aims to bridge the gap between traditional farming and modern technology. 
+        We focus on helping farmers make better decisions using data-driven insights instead of guesswork.
+      </p>
+    </div>
+  </div>
+
+  <div class="card split">
+    <div>
+      <h3>⚙️ How the System Works</h3>
+      <p>
+        The platform analyzes essential soil nutrients and environmental factors such as nitrogen, phosphorus,
+        potassium levels, temperature, humidity, pH, and rainfall. Based on these inputs, our trained machine learning
+        model recommends the most suitable crop for maximum productivity.
+      </p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6" alt="soil analysis">
+  </div>
+
+  <div class="card">
+    <h3>🚀 What Makes It Unique?</h3>
+    <div class="features">
+      <div class="feature-box">📊 Data-Based Decisions</div>
+      <div class="feature-box">🌍 Eco-Friendly Farming</div>
+      <div class="feature-box">⚡ Instant Predictions</div>
+      <div class="feature-box">📱 Mobile Friendly</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>👨‍🌾 Who Is It For?</h3>
+    <p>
+      Whether you're a small-scale farmer or an agricultural enthusiast, this system is designed to guide you 
+      toward smarter crop selection, reducing risk and improving overall yield.
+    </p>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 FarmSense AI | Smart Agriculture for a Better Future 🌍
+</footer>
+
+</body>
+</html>
